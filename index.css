@@ -1,0 +1,135 @@
+/* PAGE BACKGROUND */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(140deg, #e0f7ff, #ffe9d6);
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: #0077b6;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: white;
+    margin: 0;
+}
+
+/* HEADER NAV LINKS */
+header nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 7px 12px;
+    border-radius: 5px;
+}
+
+header nav a:hover,
+header nav .active {
+    background: #00b4d8;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 900px;
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* FLEX LAYOUT */
+.content-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* LEFT TEXT */
+.text-box {
+    flex: 1;
+    min-width: 260px;
+}
+
+/* INSPIRATION BOX */
+.inspiration-box {
+    background: #d7f3ff;
+    padding: 15px;
+    border-left: 5px solid #0077b6;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.inspiration-box h3 {
+    margin-top: 0;
+    color: #005f73;
+}
+
+/* HEALTHY FOOD BOX */
+.food-box {
+    background: #fff3cd;
+    padding: 15px;
+    border-left: 5px solid #ffb703;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.food-box h3 {
+    margin-top: 0;
+    color: #a66300;
+}
+
+/* RIGHT IMAGE */
+.image-box {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* space between images */
+}
+
+.image-box img {
+    width: 90%;
+    max-width: 300px; /* same size for both images */
+    border-radius: 12px;
+    box-shadow: 0px 0px 12px rgba(0,0,0,0.25);
+    transition: transform 0.3s; /* for hover zoom effect */
+}
+
+/* OPTIONAL HOVER ZOOM EFFECT */
+.image-box img:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    background: #0077b6;
+    padding: 12px;
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* MOBILE ADJUSTMENT */
+@media (max-width: 600px) {
+    .content-row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image-box img {
+        max-width: 90%;
+    }
+}

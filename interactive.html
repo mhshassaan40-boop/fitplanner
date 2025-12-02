@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Planner - BMI Calculator</title>
+    <link rel="stylesheet" href="interactive.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Fitness Planner</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a class="active" href="interactive.html">Fitness Tool</a></li>
+        </ul>
+    </nav>
+
+    <section class="container">
+        <h1>BMI Calculator + Exercise Generator</h1>
+        <p>Enter your details to calculate your BMI and get a personalized exercise plan.</p>
+
+        <div class="card">
+            <label>Enter Weight (kg):</label>
+            <input type="number" id="weight">
+
+            <label>Enter Height (cm):</label>
+            <input type="number" id="height">
+
+            <button onclick="calculateBMI()">Calculate BMI</button>
+
+            <div id="result"></div>
+            <div id="plan"></div>
+        </div>
+    </section>
+
+    <script src="interactive.js"></script>
+
+</body>
+</html>
